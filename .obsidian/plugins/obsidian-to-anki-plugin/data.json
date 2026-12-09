@@ -127,7 +127,8 @@
     "Pasted image 20260719104336.png",
     "Pasted image 20260719104917.png",
     "Pasted image 20260730134330.png",
-    "Modell eines Kommunikationssystems.png"
+    "Modell eines Kommunikationssystems.png",
+    "Pasted image 20261101153249.png"
   ],
   "File Hashes": {
     "Welcome.md": "bb732791fe9f896c6b5aeae133290c13",
@@ -352,16 +353,19 @@
     "göttliches Allwissen (Lernzettel)/LA/ANKI/ANKI - Darstellungsmatrizen.md": "7b2716ac42cdf68e8d5de55cabac1751",
     "göttliches Allwissen (Lernzettel)/FOSAP/ANKI/ANKI - Reguläre Sprachen.md": "f7e16d8c23efec36865bb841dd88ed63",
     "göttliches Allwissen (Lernzettel)/FOSAP/ANKI/ANKI - Kontextfreie Sprachen.md": "945a71fecfb2affc5edaf81b64c6b6a6",
-    "göttliches Allwissen (Lernzettel)/BUK/ANKI/ANKI - Turingmaschine.md": "e0cfafa4e50c98f11f550d16416d1220",
+    "göttliches Allwissen (Lernzettel)/BUK/ANKI/ANKI - Turingmaschine.md": "5cbf7e72876fecc4c608cf0474c0e813",
     "göttliches Allwissen (Lernzettel)/BUK/ANKI/ANKI - Probleme.md": "230c02e6b5e4017f61783e460c53a401",
     "göttliches Allwissen (Lernzettel)/DATCOM/ANKI/ANKI - Dienste.md": "9a3185962d23b2f2133486ec54b0a2d6",
-    "göttliches Allwissen (Lernzettel)/ST/ANKI/ANKI - Vorgehensmodelle.md": "554d6f99441e9754b0469c197addcb94",
-    "göttliches Allwissen (Lernzettel)/ST/ANKI/ANKI - Testen.md": "cc7e6703a15cc279f80e95a7791250ab",
-    "göttliches Allwissen (Lernzettel)/ST/ANKI/ANKI - KI.md": "16ca73c7c44c0b8cd3e7a7bd454e8138",
-    "göttliches Allwissen (Lernzettel)/ST/ANKI/ANKI - Anforderungsanalyse.md": "d41d8cd98f00b204e9800998ecf8427e",
-    "göttliches Allwissen (Lernzettel)/DATCOM/ANKI/ANKI - Leitungscodes.md": "9e4ba377845eb98038ae55f7b41ef4f6",
+    "göttliches Allwissen (Lernzettel)/DATCOM/ANKI/ANKI - Protokolle und Schichten.md": "1fea059473a8da87bae1e1d86bc29304",
     "göttliches Allwissen (Lernzettel)/DATCOM/ANKI/ANKI - Signalübertragung.md": "8f43dce431b9a18b6e64dda9e39526a1",
-    "göttliches Allwissen (Lernzettel)/DATCOM/ANKI/ANKI - Protokolle und Schichten.md": "1fea059473a8da87bae1e1d86bc29304"
+    "göttliches Allwissen (Lernzettel)/DATCOM/ANKI/ANKI - Leitungscodes.md": "9e4ba377845eb98038ae55f7b41ef4f6",
+    "göttliches Allwissen (Lernzettel)/ST/ANKI/ANKI - Anforderungsanalyse.md": "d41d8cd98f00b204e9800998ecf8427e",
+    "göttliches Allwissen (Lernzettel)/ST/ANKI/ANKI - Vorgehensmodelle.md": "554d6f99441e9754b0469c197addcb94",
+    "göttliches Allwissen (Lernzettel)/ST/ANKI/ANKI - KI.md": "16ca73c7c44c0b8cd3e7a7bd454e8138",
+    "göttliches Allwissen (Lernzettel)/ST/ANKI/ANKI - Testen.md": "cc7e6703a15cc279f80e95a7791250ab",
+    "göttliches Allwissen (Lernzettel)/DATCOM/ANKI/ANKI - Sicherungsschicht.md": "a84196f790f1593fd11403bdb7b94c69",
+    "göttliches Allwissen (Lernzettel)/DATCOM/ANKI/ANKI - Multiplexing.md": "4518d65728097887c036f7cd516570c2",
+    "göttliches Allwissen (Lernzettel)/BUK/ANKI/ANKI - Unentscheidbarkeit.md": "083893c816a140e4402e6c31d006014e"
   },
   "fields_dict": {
     "Bildverdeckung": [

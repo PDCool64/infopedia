@@ -52,3 +52,12 @@ Ein Ableitungsschritt wird durch $\vdash$ geschrieben.
 <!--ID: 1791889609367-->
 
 
+Was ist beim **polynomiellen** Laufzeitoverhead der Simulation einer RAM durch eine TM zu beachten? #flashcard
+Der Overhead eine RAM durch eine TM zu simulieren ist nur polynomiell, wenn die RAM im **logarithmischen Kostenmaß** gemessen wird.
+<!--ID: 1794310559058-->
+
+
+Mit welchem Laufzeit-Overhead kann eine RAM eine TM simulieren, welche $t(n)$ Schritte benötigt? #flashcard
+- uniformes Kostenmaß: $\mathcal{O}(t(n)+n)$
+- logarithmisches Kostenmaß: $\mathcal{O}((t(n)+n)\log(t(n)+n))$
+<!--ID: 1794310559069-->
